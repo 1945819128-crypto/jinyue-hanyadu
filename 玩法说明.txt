@@ -1,0 +1,84 @@
+﻿烬月 · 寒鸦渡　　第一卷　迟到的先生
+单人 3D 武侠动作试玩版
+
+Windows 电脑键鼠版
+请先把整个压缩包解压到同一个文件夹，再双击「启动烬月（独立窗口）.cmd」。
+启动器会查找本机的 Chrome 或 Edge，以独立窗口打开同目录下的 game.html。
+如果打不开，可以直接用 Chrome 或 Edge 打开 game.html。右键格挡也可以用 L 键代替。
+游戏支持离线运行，无需另装游戏客户端。主界面右下角可以全屏。
+
+第一次玩建议点主菜单第一项「竞技场」，选「新手教学」。跟随提示练一遍，回车可随时跳过或结束教学。
+
+竞技场 · 六阵
+可以自由指定起始对手、起手兵器和场地，获胜后进入下一阵。习武、鏖战、绝境会改变血量、出招、伤害、振刀窗口、角力难度与药品数量。默认鏖战。自由练招中双方不会倒下，可直接挑空，按 T 反复练习角力。
+
+推荐键鼠操作
+WASD 移动，左 Shift 闪避。按住鼠标左键自动连击，松开停止续招。按住右键格挡，金光时点右键振刀。
+空格换下一把，C 换上一把，也可以滚动滚轮。1 长刀、2 双刃、3 重剑可直接选择。击中后立即换武，会追加换武攻击。
+E 重击，轻击中接 E 可以变招。F 反击或处决，Q 月蚀，Z 回血。
+R 挑空。轻身对手可在二连击、振刀或架势达到 20 后挑空。重甲需要振刀或架势达到 55，巨躯必须先破势。
+空中继续按住左键或换武追击，轻身、重甲、巨躯分别可追四、二、一次。按 E 下砸。
+试试长刀起手，按住左键打中两次 → R 挑空 → 空格换武 → E 下砸。
+角力时按住左键蓄力，也可以连点。游标进入金区按 F 完美反击。错过金区还有普通追击机会。
+敌人破势后按 F 处决，白圈和金圈重合时点左键，追加 28 点伤害。错过保留普通处决。
+月华圆环蓄满后亮起，靠近对手按 Q。
+原有自定义键位会保留。想用新布局，在「游戏设置 → 自定义按键 → 竞技场」点「推荐键位」，也可以切回「旧版键位」。竞技场和主线分开保存。
+按 P 可查连招谱或打开设置。自定义按键时，点一下要改的动作，再按键盘或鼠标左、中、右键。若冲突，再按一次交换，Esc 取消。保留按键见设置页。
+画面默认精致。电影档增加屏幕空间光线追踪接触阴影和反射清晰度，对显卡要求较高，效果限于视野内可见的表面。卡顿可选流畅或降低渲染比例。
+
+主线「夜渡山河」
+学堂序章按 F 或回车继续，也可以点画面上的按钮。
+靠近可交谈的人或可操作的物件，上方会出现 F 提示。按 X 跳过当前这段剧情。交谈时按 Esc 可离开，稍后再从头交谈。已完成对话的角色可用 F 回顾，不会重复发放药品。
+沿山路寻找妹妹和失踪的学生。三处地区、六场战斗按顺序推进。首领战后请跟随提示完成救援，继续到学堂尾声。路边的红布、车辙和脚印会指路。
+WASD 移动，按住 C 慢走，松开 C 小跑，按住 Shift 疾跑。鼠标和左右方向键转动镜头。空格翻滚。
+按 M 查看山河图，再按 M 或 Esc 返回。白箭头是镜头朝向，金色标记是当前目标，左上角箭头指向下一段路。
+靠近敌人自动迎战，稍远时也能按 F 或左键提前开战。战斗自动锁定，结束后在原地继续探索。
+行进时每隔几秒保存一次，完成对话或战斗也会保存。战斗时直接关窗口会退回上一处探索存档。
+本章重新设计了路线和故事，使用独立存档。旧版进度保留在原浏览器内，不能直接续接。请固定使用同一个入口和浏览器。
+另有「振刀试炼」。试炼双方不会倒下，可先在这里练习格挡和振刀。
+
+主线与振刀试炼的默认战斗操作
+
+W / S　　　　 靠近 / 远离
+A / D　　　　 绕步
+鼠标　　　　　微调锁敌镜头
+左键 / J　　　轻击，连段随当前兵器变化
+中键 / K　　　重击，增加敌人架势压力
+右键 / L　　　长按格挡，金光时点按振刀
+空格　　　　　按方向翻滚，战斗中不按方向则后撤。红色危招必须闪避
+F　　　　　 　振刀或极限闪避后追斩，破势后施放两段处决
+Q　　　　　 　月华满后发动「月蚀」
+E　　　　　 　回春散，恢复 48 点气血
+Esc / P　　　 暂停、设置或返回主界面
+
+「连」字出现时还有下一击，松开右键观察提示，金光再振刀，红光要闪避。
+击败普通守敌恢复 48 点气血。挑战船老大前恢复满血并补足至少两份回春散。战败可从当前战斗前重试。
+镜头、音乐默认 100。大世界与竞技场使用 Wuxia2，试炼及竞技场可导入本地音乐。
+如果设备较慢，可在游戏设置降低渲染比例。右键与浏览器手势冲突时可使用 L 键。按 P 可随时暂停。
+
+制作与素材
+
+公开版配乐为 PeriTune（むつき醒）的 Wuxia2，CC BY 4.0。
+https://peritune.com/blog/2018/10/13/wuxia2/
+https://creativecommons.org/licenses/by/4.0/
+探索移动和碰撞参考并改编自 yusufmalikul / simple-3d-open-world（MIT）
+https://github.com/yusufmalikul/simple-3d-open-world
+引擎与地形噪声来自 three.js r170（MIT）。许可文本内嵌在 HTML 源文件末尾。
+妹妹和学童的面部基于 MakeHuman 的 CC0 基础网格和年龄形态，另制衣装、发型和表情。
+https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data
+其他人物面部模型取自 Three.js 示例，截取自 Infinite, 3D Head Scan by Lee Perry-Smith，重配材质，CC BY 3.0。
+https://github.com/mrdoob/three.js/tree/r170/examples/models/gltf/LeePerrySmith
+https://creativecommons.org/licenses/by/3.0/
+林地、苔石、岩壁、旧木、树皮、皮革和金属贴图来自 Poly Haven（CC0）
+https://polyhaven.com/a/forrest_ground_01
+https://polyhaven.com/a/mossy_cobblestone
+https://polyhaven.com/a/rock_face
+https://polyhaven.com/a/rock_01
+https://polyhaven.com/a/bark_willow_02
+https://polyhaven.com/a/medieval_wood
+https://polyhaven.com/a/metal_plate
+https://polyhaven.com/a/fabric_leather_02
+探索步态与待机动画取自 Quaternius Universal Animation Library 1、2（CC0），重定向骨骼并按步幅混合。
+https://quaternius.com/packs/universalanimationlibrary.html
+https://quaternius.com/packs/universalanimationlibrary2.html
+其余角色、动作与录音的素材署名和授权链接请看游戏内「制作与鸣谢」。
